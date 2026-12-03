@@ -1,0 +1,204 @@
+:root {
+  --bg: #f4f7fb;
+  --surface: #ffffff;
+  --surface-alt: #f8fafc;
+  --text: #0f172a;
+  --muted: #475569;
+  --border: #e2e8f0;
+  --primary: #1d4ed8;
+  --primary-soft: #eff6ff;
+  --accent: #0f766e;
+  --radius: 16px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body.public-legal-body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Tajawal", "Cairo", "Segoe UI", Tahoma, sans-serif;
+  background: radial-gradient(circle at top right, #e0ecff 0%, var(--bg) 45%);
+  color: var(--text);
+  line-height: 1.85;
+  display: flex;
+  flex-direction: column;
+}
+
+.public-legal-header {
+  background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+  color: #ffffff;
+  padding: 2.5rem 1.25rem 2rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.public-legal-shell {
+  width: min(100%, 880px);
+  margin: 0 auto;
+}
+
+.public-legal-brand {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.public-legal-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.3rem 0.85rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.public-legal-meta {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.public-legal-title {
+  margin: 0;
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+  line-height: 1.35;
+}
+
+.public-legal-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1.25rem;
+}
+
+.public-legal-nav-link {
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.9);
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  padding: 0.45rem 1rem;
+  border-radius: 10px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.public-legal-nav-link:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.public-legal-nav-link.is-active {
+  background: #ffffff;
+  color: #1e3a8a;
+  border-color: #ffffff;
+}
+
+.public-legal-main {
+  flex: 1;
+  padding: 2rem 1.25rem 3rem;
+}
+
+.public-legal-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+}
+
+.public-legal-content h1 {
+  margin: 0 0 1rem;
+  font-size: 1.55rem;
+  color: #0f172a;
+}
+
+.public-legal-content h2 {
+  margin: 2rem 0 0.75rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--border);
+  font-size: 1.2rem;
+  color: #1e3a8a;
+}
+
+.public-legal-content h3 {
+  margin: 1.35rem 0 0.5rem;
+  font-size: 1.05rem;
+  color: #0f172a;
+}
+
+.public-legal-content p {
+  margin: 0 0 0.95rem;
+  color: #1e293b;
+}
+
+.public-legal-content ul,
+.public-legal-content ol {
+  margin: 0 0 1rem;
+  padding-inline-start: 1.5rem;
+}
+
+.public-legal-content li {
+  margin-bottom: 0.45rem;
+  color: #1e293b;
+}
+
+.public-legal-content blockquote {
+  margin: 1.25rem 0;
+  padding: 0.9rem 1.15rem;
+  background: var(--primary-soft);
+  border-inline-start: 4px solid var(--primary);
+  border-radius: 10px;
+}
+
+.public-legal-content blockquote p:last-child {
+  margin-bottom: 0;
+}
+
+.public-legal-content code {
+  direction: ltr;
+  unicode-bidi: isolate;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.1rem 0.45rem;
+  font-size: 0.9em;
+}
+
+.public-legal-content a {
+  color: var(--primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.public-legal-footer {
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+  padding: 1.35rem 1.25rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.public-legal-footer-grid {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.public-legal-footer a {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.public-legal-footer a:hover {
+  text-decoration: underline;
+}
